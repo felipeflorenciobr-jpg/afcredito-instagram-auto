@@ -1,0 +1,415 @@
+{
+  "month": "2026-12",
+  "timezone": "America/Sao_Paulo",
+  "account_proposed": "@afcredito.valedoribeira",
+  "state": "draft_not_publishable",
+  "publication_enabled": false,
+  "proposed_slots": {
+    "10": "FEED",
+    "14": "FEED",
+    "18": "STORY"
+  },
+  "sources": [
+    {
+      "brand": "AF Crédito",
+      "folder_id": "1rccVDmeU4FFNegioUn5hWkF8x_VWsgy9",
+      "presentation_id": "1AqO3JYwEuVZ98qvVm8FBSH5rXSroHJGqJNiAq0pLE9w",
+      "feed_folder_id": "1SXdYboMAxar9g_2E1xSeVU02DrduJyxN",
+      "assets": [
+        {
+          "id": "1rrcWN8-uO8aSpNg8rH-EeYowM-deHqDj",
+          "name": "Prancheta 10.png",
+          "size": "2173433",
+          "mime": "image/png",
+          "url": "https://drive.google.com/file/d/1rrcWN8-uO8aSpNg8rH-EeYowM-deHqDj/view?usp=drivesdk"
+        },
+        {
+          "id": "1BSwH-BZLKOxvwf1xxIIiCQxsQ4pRmxdf",
+          "name": "Prancheta 9.png",
+          "size": "1639036",
+          "mime": "image/png",
+          "url": "https://drive.google.com/file/d/1BSwH-BZLKOxvwf1xxIIiCQxsQ4pRmxdf/view?usp=drivesdk"
+        },
+        {
+          "id": "1-tIv1M1AVjbQ3FDr-GkJuieA0FF80OQi",
+          "name": "Prancheta 8.png",
+          "size": "2158793",
+          "mime": "image/png",
+          "url": "https://drive.google.com/file/d/1-tIv1M1AVjbQ3FDr-GkJuieA0FF80OQi/view?usp=drivesdk"
+        },
+        {
+          "id": "1MqT26JIUaLC_PaZYePOPTcSuDzgoUlrg",
+          "name": "Prancheta 7.png",
+          "size": "1792215",
+          "mime": "image/png",
+          "url": "https://drive.google.com/file/d/1MqT26JIUaLC_PaZYePOPTcSuDzgoUlrg/view?usp=drivesdk"
+        },
+        {
+          "id": "1AYZ379g5t3AyWAf5-gTInoRuH26rpkln",
+          "name": "Prancheta 6.png",
+          "size": "2073900",
+          "mime": "image/png",
+          "url": "https://drive.google.com/file/d/1AYZ379g5t3AyWAf5-gTInoRuH26rpkln/view?usp=drivesdk"
+        },
+        {
+          "id": "1LkmYzA2opvOUJ8iO4ys3Q10o4VuPrJ-T",
+          "name": "Prancheta 5.png",
+          "size": "1771551",
+          "mime": "image/png",
+          "url": "https://drive.google.com/file/d/1LkmYzA2opvOUJ8iO4ys3Q10o4VuPrJ-T/view?usp=drivesdk"
+        },
+        {
+          "id": "1CvRobaBDNgif_lqCUtpFXi3pyiGsgmGD",
+          "name": "Prancheta 4.png",
+          "size": "2232835",
+          "mime": "image/png",
+          "url": "https://drive.google.com/file/d/1CvRobaBDNgif_lqCUtpFXi3pyiGsgmGD/view?usp=drivesdk"
+        },
+        {
+          "id": "12tfFGSYIwEMgy6I_xbQxMI8hbKtzr5Lf",
+          "name": "Prancheta 3.png",
+          "size": "2018237",
+          "mime": "image/png",
+          "url": "https://drive.google.com/file/d/12tfFGSYIwEMgy6I_xbQxMI8hbKtzr5Lf/view?usp=drivesdk"
+        },
+        {
+          "id": "1T73503zVCMZfr2iNNo8k5znJnXhY-Pt7",
+          "name": "Prancheta 2.png",
+          "size": "2540499",
+          "mime": "image/png",
+          "url": "https://drive.google.com/file/d/1T73503zVCMZfr2iNNo8k5znJnXhY-Pt7/view?usp=drivesdk"
+        },
+        {
+          "id": "1Jy-Au_hN7Rvwg706rTh4Ivk4-Jf2G7ot",
+          "name": "Prancheta 1.png",
+          "size": "2007692",
+          "mime": "image/png",
+          "url": "https://drive.google.com/file/d/1Jy-Au_hN7Rvwg706rTh4Ivk4-Jf2G7ot/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "brand": "AF Seguros",
+      "folder_id": "1gjczPUA9Wgz9hkeiO2t-vz3lLIUsOeCo",
+      "presentation_id": "1GWIF_umahQKfa4FR5B5jEXecl-URzIvexCh512vVhWk",
+      "feed_folder_id": "1EJmqoe2DCez7ZTQc1512cvjDZbLyi6Wn",
+      "assets": [
+        {
+          "id": "1dILIPqd3kviR-kaxagy8jAb1KEmkUzyn",
+          "name": "Prancheta 9.png",
+          "size": "2684908",
+          "mime": "image/png",
+          "url": "https://drive.google.com/file/d/1dILIPqd3kviR-kaxagy8jAb1KEmkUzyn/view?usp=drivesdk"
+        },
+        {
+          "id": "1vS4g28m32V5BHr5kgYurGL5iCo5GncM5",
+          "name": "Prancheta 8.png",
+          "size": "1990576",
+          "mime": "image/png",
+          "url": "https://drive.google.com/file/d/1vS4g28m32V5BHr5kgYurGL5iCo5GncM5/view?usp=drivesdk"
+        },
+        {
+          "id": "1-9Npkqr2PAts07ThNaHmCqKr26yXjdkZ",
+          "name": "Prancheta 7.png",
+          "size": "1815082",
+          "mime": "image/png",
+          "url": "https://drive.google.com/file/d/1-9Npkqr2PAts07ThNaHmCqKr26yXjdkZ/view?usp=drivesdk"
+        },
+        {
+          "id": "1R7xmt1rONk0-8zAbeEyhvRmk1C4AEVFq",
+          "name": "Prancheta 6.png",
+          "size": "2227157",
+          "mime": "image/png",
+          "url": "https://drive.google.com/file/d/1R7xmt1rONk0-8zAbeEyhvRmk1C4AEVFq/view?usp=drivesdk"
+        },
+        {
+          "id": "1QmV6E8DtFPKDr7HrWS53TSJ1yFfB383Z",
+          "name": "Prancheta 5.png",
+          "size": "1299674",
+          "mime": "image/png",
+          "url": "https://drive.google.com/file/d/1QmV6E8DtFPKDr7HrWS53TSJ1yFfB383Z/view?usp=drivesdk"
+        },
+        {
+          "id": "1XQanp1JS5eZaMvVXFwCG1qIQvcSBd7Q_",
+          "name": "Prancheta 4.png",
+          "size": "1805248",
+          "mime": "image/png",
+          "url": "https://drive.google.com/file/d/1XQanp1JS5eZaMvVXFwCG1qIQvcSBd7Q_/view?usp=drivesdk"
+        },
+        {
+          "id": "1rLerYpbp6MxWzkouhhWZHFButczHEm76",
+          "name": "Prancheta 3.png",
+          "size": "1519965",
+          "mime": "image/png",
+          "url": "https://drive.google.com/file/d/1rLerYpbp6MxWzkouhhWZHFButczHEm76/view?usp=drivesdk"
+        },
+        {
+          "id": "1SX031m18HhAmD-QZGfYtl7CiNETlsBNl",
+          "name": "Prancheta 2.png",
+          "size": "2002863",
+          "mime": "image/png",
+          "url": "https://drive.google.com/file/d/1SX031m18HhAmD-QZGfYtl7CiNETlsBNl/view?usp=drivesdk"
+        },
+        {
+          "id": "1KrXJfrsGqrKTizGRfxJYDaqThqiu3jZ2",
+          "name": "Prancheta 1.png",
+          "size": "1455567",
+          "mime": "image/png",
+          "url": "https://drive.google.com/file/d/1KrXJfrsGqrKTizGRfxJYDaqThqiu3jZ2/view?usp=drivesdk"
+        }
+      ]
+    }
+  ],
+  "official_caption_candidates": [
+    {
+      "date": "2026-12-01",
+      "slot_proposed": "10",
+      "type": "FEED",
+      "brand": "AF Crédito",
+      "caption": "Trabalha com carteira assinada e quer conhecer suas opções de crédito?\nNa AF Crédito, você conta com atendimento humanizado e orientação para entender as condições disponíveis para o seu perfil.\nFale com nossa equipe pelo WhatsApp e esclareça suas dúvidas.\nCrédito sujeito à análise, elegibilidade e condições da instituição financeira.\n#AFCrédito #CréditoCLT #CarteiraAssinada #CréditoConsciente",
+      "presentation_id": "1AqO3JYwEuVZ98qvVm8FBSH5rXSroHJGqJNiAq0pLE9w",
+      "slide_id": "h6ff457164a6f928b_0_0",
+      "slide_number": 2,
+      "artwork": null,
+      "approved": false,
+      "status": "pending_artwork_verification"
+    },
+    {
+      "date": "2026-12-04",
+      "slot_proposed": "10",
+      "type": "FEED",
+      "brand": "AF Crédito",
+      "caption": "Você sabia que beneficiários do BPC/LOAS podem ter acesso ao crédito consignado, conforme os critérios vigentes?\nNossa equipe está preparada para esclarecer suas dúvidas e explicar cada etapa da contratação com transparência.\nEntre em contato pelo WhatsApp e conheça as condições disponíveis.\nSujeito à elegibilidade, margem consignável e análise da instituição financeira.\n#AFCrédito #BPC #LOAS #CréditoConsignado",
+      "presentation_id": "1AqO3JYwEuVZ98qvVm8FBSH5rXSroHJGqJNiAq0pLE9w",
+      "slide_id": "h6ff457164a6f928b_0_8",
+      "slide_number": 3,
+      "artwork": null,
+      "approved": false,
+      "status": "blocked_previous_policy"
+    },
+    {
+      "date": "2026-12-04",
+      "slot_proposed": "14",
+      "type": "FEED",
+      "brand": "AF Seguros",
+      "caption": "🏍️ Seja para trabalhar, passear ou conquistar sua independência, sua moto faz parte da sua história.\nCom a AF Seguros, você encontra opções de proteção alinhadas à sua rotina.\nNão deixe para pensar em seguro depois de um imprevisto.\n📲 Envie MOTO no direct e conheça suas possibilidades.\n#AFSeguros #SeguroMoto #Motociclistas #SeguroDeMoto #Motociclismo",
+      "presentation_id": "1GWIF_umahQKfa4FR5B5jEXecl-URzIvexCh512vVhWk",
+      "slide_id": "h3b881d1b8ffce524_0_4",
+      "slide_number": 3,
+      "artwork": null,
+      "approved": false,
+      "status": "pending_artwork_verification"
+    },
+    {
+      "date": "2026-12-08",
+      "slot_proposed": "10",
+      "type": "FEED",
+      "brand": "AF Crédito",
+      "caption": "A antecipação do saque-aniversário do FGTS é uma modalidade de empréstimo que utiliza saques futuros como garantia.\nAntes de contratar, é importante conhecer as regras, os custos e os impactos sobre o seu saldo.\nA AF Crédito te ajuda a entender cada detalhe.\nFale com nossa equipe pelo WhatsApp.\n#AFCrédito #FGTS #SaqueAniversário #AntecipaçãoFGTS",
+      "presentation_id": "1AqO3JYwEuVZ98qvVm8FBSH5rXSroHJGqJNiAq0pLE9w",
+      "slide_id": "h6ff457164a6f928b_0_13",
+      "slide_number": 4,
+      "artwork": null,
+      "approved": false,
+      "status": "blocked_previous_policy"
+    },
+    {
+      "date": "2026-12-08",
+      "slot_proposed": "14",
+      "type": "FEED",
+      "brand": "AF Seguros",
+      "caption": "🌱 Cada safra carrega investimentos, dedicação e planejamento.\nPor isso, proteger sua atividade rural também faz parte de uma gestão estratégica.\nA AF Seguros oferece atendimento personalizado para ajudar você a encontrar soluções de proteção adequadas à realidade do seu negócio.\n📲 Envie RURAL no direct e converse com nossa equipe.\n#AFSeguros #SeguroRural #Agronegócio #AgroBrasil #ProdutorRural",
+      "presentation_id": "1GWIF_umahQKfa4FR5B5jEXecl-URzIvexCh512vVhWk",
+      "slide_id": "h3b881d1b8ffce524_0_7",
+      "slide_number": 4,
+      "artwork": null,
+      "approved": false,
+      "status": "pending_artwork_verification"
+    },
+    {
+      "date": "2026-12-11",
+      "slot_proposed": "10",
+      "type": "FEED",
+      "brand": "AF Crédito",
+      "caption": "A casa própria ou a troca de carro estão entre seus próximos objetivos?\nO consórcio é uma alternativa para quem deseja planejar uma aquisição ao longo do tempo.\nConheça as condições, os custos e as formas de contemplação antes de escolher seu plano.\nConverse com a AF Crédito pelo WhatsApp.\n#AFCrédito #Consórcio #PlanejamentoFinanceiro #Conquistas",
+      "presentation_id": "1AqO3JYwEuVZ98qvVm8FBSH5rXSroHJGqJNiAq0pLE9w",
+      "slide_id": "h6ff457164a6f928b_0_18",
+      "slide_number": 5,
+      "artwork": null,
+      "approved": false,
+      "status": "pending_artwork_verification"
+    },
+    {
+      "date": "2026-12-11",
+      "slot_proposed": "14",
+      "type": "FEED",
+      "brand": "AF Seguros",
+      "caption": "🚗 Você sabe o que um seguro automóvel pode oferecer além da cobertura contra colisões?\nExistem diferentes possibilidades de proteção para lidar com os imprevistos do dia a dia, conforme o plano contratado.\nNa AF Seguros, você conta com atendimento personalizado para entender suas opções e fazer uma escolha mais consciente.\n📲 Envie AUTO no direct e solicite sua cotação.\n#AFSeguros #SeguroAutomóvel #SeguroAuto #Seguros #SegurançaNoTrânsito",
+      "presentation_id": "1GWIF_umahQKfa4FR5B5jEXecl-URzIvexCh512vVhWk",
+      "slide_id": "h3b881d1b8ffce524_0_10",
+      "slide_number": 5,
+      "artwork": null,
+      "approved": false,
+      "status": "pending_artwork_verification"
+    },
+    {
+      "date": "2026-12-15",
+      "slot_proposed": "10",
+      "type": "FEED",
+      "brand": "AF Crédito",
+      "caption": "Contratar crédito é uma decisão que merece atenção.\nNo crédito CLT, é fundamental entender as condições da contratação, os custos envolvidos e como as parcelas descontadas em folha podem impactar seu orçamento.\nAqui na AF Crédito, transparência faz parte de cada atendimento.\nSalve este conteúdo para consultar quando precisar e fale com nossa equipe pelo WhatsApp.\n#AFCrédito #CréditoCLT #EducaçãoFinanceira #CréditoConsciente",
+      "presentation_id": "1AqO3JYwEuVZ98qvVm8FBSH5rXSroHJGqJNiAq0pLE9w",
+      "slide_id": "h6ff457164a6f928b_0_23",
+      "slide_number": 6,
+      "artwork": null,
+      "approved": false,
+      "status": "pending_artwork_verification"
+    },
+    {
+      "date": "2026-12-15",
+      "slot_proposed": "14",
+      "type": "FEED",
+      "brand": "AF Seguros",
+      "caption": "🏠 As férias começam com planejamento. E a proteção da sua casa também deve fazer parte dele.\nO seguro residencial pode oferecer diferentes coberturas e serviços para ajudar você a lidar com imprevistos.\nAproveite seus momentos de descanso com mais tranquilidade.\n📲 Envie CASA no direct e conheça nossas soluções.\n#AFSeguros #SeguroResidencial #MinhaCasa #Seguros #Férias",
+      "presentation_id": "1GWIF_umahQKfa4FR5B5jEXecl-URzIvexCh512vVhWk",
+      "slide_id": "h3b881d1b8ffce524_0_13",
+      "slide_number": 6,
+      "artwork": null,
+      "approved": false,
+      "status": "pending_artwork_verification"
+    },
+    {
+      "date": "2026-12-18",
+      "slot_proposed": "10",
+      "type": "FEED",
+      "brand": "AF Crédito",
+      "caption": "Cada pessoa tem uma realidade financeira diferente. Por isso, entender as condições de um empréstimo consignado é essencial.\nConheça o valor das parcelas, o prazo de pagamento e o impacto dos descontos no seu benefício antes de contratar.\nNa AF Crédito, você encontra um atendimento que respeita suas necessidades e suas decisões.\nConverse com nossa equipe pelo WhatsApp.\n#AFCrédito #BPCLOAS #Consignado #Transparência",
+      "presentation_id": "1AqO3JYwEuVZ98qvVm8FBSH5rXSroHJGqJNiAq0pLE9w",
+      "slide_id": "h6ff457164a6f928b_0_28",
+      "slide_number": 7,
+      "artwork": null,
+      "approved": false,
+      "status": "pending_artwork_verification"
+    },
+    {
+      "date": "2026-12-18",
+      "slot_proposed": "14",
+      "type": "FEED",
+      "brand": "AF Seguros",
+      "caption": "✈️ Passagens compradas, malas prontas e roteiro definido. Mas e o seguro viagem?\nDependendo do plano contratado, ele pode oferecer assistência médica, proteção relacionada à bagagem e outros serviços durante sua viagem.\nInclua a proteção no seu planejamento e aproveite melhor cada destino.\n📲 Envie VIAGEM no direct e conheça suas opções.\n#AFSeguros #SeguroViagem #Férias #Viajar #Turismo",
+      "presentation_id": "1GWIF_umahQKfa4FR5B5jEXecl-URzIvexCh512vVhWk",
+      "slide_id": "h3b881d1b8ffce524_0_16",
+      "slide_number": 7,
+      "artwork": null,
+      "approved": false,
+      "status": "pending_artwork_verification"
+    },
+    {
+      "date": "2026-12-22",
+      "slot_proposed": "10",
+      "type": "FEED",
+      "brand": "AF Crédito",
+      "caption": "Antecipar o saque-aniversário do FGTS pode fazer sentido em determinadas situações, mas é importante avaliar sua necessidade e conhecer as condições da operação.\nAo contratar, parte do saldo do FGTS fica bloqueada como garantia do empréstimo.\nPor isso, informação e planejamento fazem toda a diferença.\nTem dúvidas? Conte com a AF Crédito.\n#AFCrédito #FGTS #SaqueAniversário #OrganizaçãoFinanceira",
+      "presentation_id": "1AqO3JYwEuVZ98qvVm8FBSH5rXSroHJGqJNiAq0pLE9w",
+      "slide_id": "h6ff457164a6f928b_0_33",
+      "slide_number": 8,
+      "artwork": null,
+      "approved": false,
+      "status": "blocked_previous_policy"
+    },
+    {
+      "date": "2026-12-22",
+      "slot_proposed": "14",
+      "type": "FEED",
+      "brand": "AF Seguros",
+      "caption": "💙 Existem conquistas que vão muito além dos bens materiais.\nCuidar da família, construir um futuro e planejar a segurança de quem amamos também são formas de proteção.\nO seguro de vida pode fazer parte desse planejamento.\n📲 Converse com a AF Seguros pelo direct e conheça as possibilidades para o seu perfil.\n#AFSeguros #SeguroDeVida #ProteçãoFamiliar #Família #Planejamento",
+      "presentation_id": "1GWIF_umahQKfa4FR5B5jEXecl-URzIvexCh512vVhWk",
+      "slide_id": "h3b881d1b8ffce524_0_19",
+      "slide_number": 8,
+      "artwork": null,
+      "approved": false,
+      "status": "pending_artwork_verification"
+    },
+    {
+      "date": "2026-12-25",
+      "slot_proposed": "10",
+      "type": "FEED",
+      "brand": "AF Crédito",
+      "caption": "Que neste Natal não faltem amor, esperança e bons momentos ao lado de quem realmente importa.\nAgradecemos a confiança de cada cliente que faz parte da nossa história.\nDesejamos a você e sua família um Natal repleto de paz, união e felicidade.\nCom carinho, equipe AF Crédito.\n#AFCrédito #FelizNatal #Natal2026 #Gratidão",
+      "presentation_id": "1AqO3JYwEuVZ98qvVm8FBSH5rXSroHJGqJNiAq0pLE9w",
+      "slide_id": "h6ff457164a6f928b_0_38",
+      "slide_number": 9,
+      "artwork": null,
+      "approved": false,
+      "status": "pending_artwork_verification"
+    },
+    {
+      "date": "2026-12-25",
+      "slot_proposed": "14",
+      "type": "FEED",
+      "brand": "AF Seguros",
+      "caption": "🎄 Neste Natal, que os melhores momentos sejam compartilhados com as pessoas que tornam sua vida especial.\nDesejamos a todos os nossos clientes, amigos e parceiros uma celebração repleta de amor, união e felicidade.\nFeliz Natal!\nCom carinho, equipe AF Seguros.\n#AFSeguros #FelizNatal #Natal2026 #BoasFestas",
+      "presentation_id": "1GWIF_umahQKfa4FR5B5jEXecl-URzIvexCh512vVhWk",
+      "slide_id": "h3b881d1b8ffce524_0_22",
+      "slide_number": 9,
+      "artwork": null,
+      "approved": false,
+      "status": "pending_artwork_verification"
+    },
+    {
+      "date": "2026-12-29",
+      "slot_proposed": "10",
+      "type": "FEED",
+      "brand": "AF Crédito",
+      "caption": "Um novo ano está chegando. E com ele, novos planos, objetivos e possibilidades.\nSe conquistar um imóvel ou trocar de carro faz parte das suas metas, vale conhecer como funciona o consórcio.\nPlanejar também é entender os custos, os prazos e as condições de contemplação.\nFale com a AF Crédito e conheça as opções disponíveis.\n#AFCrédito #Consórcio #Metas2027 #PlanejamentoFinanceiro",
+      "presentation_id": "1AqO3JYwEuVZ98qvVm8FBSH5rXSroHJGqJNiAq0pLE9w",
+      "slide_id": "h6ff457164a6f928b_0_43",
+      "slide_number": 10,
+      "artwork": null,
+      "approved": false,
+      "status": "pending_artwork_verification"
+    },
+    {
+      "date": "2026-12-31",
+      "slot_proposed": "10",
+      "type": "FEED",
+      "brand": "AF Crédito",
+      "caption": "✨ Um novo ano, novos sonhos e infinitas possibilidades!\nQue 2027 seja marcado por grandes conquistas, prosperidade e muitos motivos para celebrar.\nAgradecemos a confiança de cada cliente que fez parte da nossa história em 2026. Seguimos juntos, construindo caminhos para transformar planos em realidade.\nA equipe AF Crédito deseja a você e sua família um Feliz Ano Novo! 💙\n#AFCrédito #FelizAnoNovo #2027 #NovasConquistas #Prosperidade",
+      "presentation_id": "1AqO3JYwEuVZ98qvVm8FBSH5rXSroHJGqJNiAq0pLE9w",
+      "slide_id": "h6ff457164a6f928b_0_48",
+      "slide_number": 11,
+      "artwork": null,
+      "approved": false,
+      "status": "pending_artwork_verification"
+    },
+    {
+      "date": "2026-12-31",
+      "slot_proposed": "14",
+      "type": "FEED",
+      "brand": "AF Seguros",
+      "caption": "✨ Um novo ano traz novas oportunidades, sonhos e conquistas.\nAgradecemos a cada cliente e parceiro que fez parte da nossa trajetória em 2026.\nEm 2027, seguimos com o compromisso de oferecer atendimento personalizado e ajudar você a proteger aquilo que realmente importa.\nFeliz Ano Novo!\nEquipe AF Seguros.\n#AFSeguros #Feliz2027 #AnoNovo #NovasConquistas #BoasFestas",
+      "presentation_id": "1GWIF_umahQKfa4FR5B5jEXecl-URzIvexCh512vVhWk",
+      "slide_id": "h3b881d1b8ffce524_0_25",
+      "slide_number": 10,
+      "artwork": null,
+      "approved": false,
+      "status": "pending_artwork_verification"
+    }
+  ],
+  "unmapped_slides": [
+    {
+      "brand": "AF Seguros",
+      "slide": 2,
+      "slide_id": "h3b881d1b8ffce524_0_0",
+      "text": "AAAAAAAAAA",
+      "status": "missing_date_and_caption"
+    }
+  ],
+  "notes": [
+    "Slots are proposals, not approved schedule.",
+    "No artwork association inferred from file names; visual review and SHA256 required.",
+    "Preserve FGTS/LOAS exclusion from November until explicitly reviewed.",
+    "Never execute November workflow in December.",
+    "Do not publish any item until calendar, artwork and caption are approved."
+  ]
+}
