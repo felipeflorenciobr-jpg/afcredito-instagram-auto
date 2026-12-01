@@ -289,7 +289,7 @@
       "slide_number": 7,
       "artwork": null,
       "approved": false,
-      "status": "pending_artwork_verification"
+      "status": "blocked_previous_policy"
     },
     {
       "date": "2026-12-18",
