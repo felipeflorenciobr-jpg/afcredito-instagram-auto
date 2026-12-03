@@ -1,0 +1,458 @@
+{
+  "account": "afcredito.valedoribeira",
+  "timezone": "America/Sao_Paulo",
+  "items": [
+    {
+      "id": "dec2026_2026-12-04_10",
+      "at": "2026-12-04T10:14:00-03:00",
+      "kind": "FEED",
+      "title": "Seu carro começa com um plano.",
+      "caption": "Quanto você quer investir no próximo carro? Comece pelo preço do veículo, pelo prazo em que pretende comprar e por uma parcela que caiba também nos meses apertados. Se o prazo for flexível, vale comparar planos de consórcio e os custos de cada grupo. A contemplação segue as regras de sorteio ou lance e não tem data garantida.\n\nConfira as opções de consórcio no link da bio.\n\n#AFCrédito #Consórcio #PlanejamentoFinanceiro",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-04-10-feed.jpg",
+          "sha256": "4916bb76f264dc9897798a072a40f41149120b0987b73f4b0dba67ef56461cf0"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-05_18",
+      "at": "2026-12-05T18:14:00-03:00",
+      "kind": "STORY",
+      "title": "Quem dirige o carro na sua casa?",
+      "caption": "",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-05-18-story.jpg",
+          "sha256": "dab37db18a21840ca005eb04598370ac23357656f546cdcc2e246391a77ccc6f"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-06_18",
+      "at": "2026-12-06T18:14:00-03:00",
+      "kind": "STORY",
+      "title": "Em qual bairro você compraria?",
+      "caption": "",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-06-18-story.jpg",
+          "sha256": "7dd2dbff16d14c910da2f4ac83045e51997a347aab2ffcc6a8bcd9ffb2bb9523"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-08_14",
+      "at": "2026-12-08T14:14:00-03:00",
+      "kind": "FEED",
+      "title": "Seguro rural",
+      "caption": "🌱 Cada safra carrega investimentos, dedicação e planejamento. Por isso, proteger sua atividade rural também faz parte de uma gestão estratégica. A AF Seguros oferece atendimento personalizado para ajudar você a encontrar soluções de proteção adequadas à realidade do seu negócio.\n\n📲 Envie RURAL no direct e converse com nossa equipe.\n\n#AFSeguros #SeguroRural #Agronegócio #AgroBrasil #ProdutorRural",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-08-14-feed.jpg",
+          "sha256": "9965f1cffb097b0b23dda908e2adeaab0fb4ae7f88da61ddeffc44c5354a1d82"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-08_18",
+      "at": "2026-12-08T18:14:00-03:00",
+      "kind": "STORY",
+      "title": "Moto para trabalhar ou passear?",
+      "caption": "",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-08-18-story.jpg",
+          "sha256": "bbc4da02d5605efbb62edc2b0b281643bd2ed36388ae946aea3853e517eb2be8"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-09_10",
+      "at": "2026-12-09T10:14:00-03:00",
+      "kind": "FEED",
+      "title": "Tem consignado em outro banco?",
+      "caption": "Se você está pesquisando portabilidade, consulte em qual banco está o contrato e quantas parcelas ainda faltam. A troca depende das condições da nova instituição e das regras aplicáveis ao benefício.\n\nNo link da bio, escolha a opção de consignado do INSS para falar sobre portabilidade.\n\n#AFCrédito #ConsignadoINSS #CréditoConsciente",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-09-10-feed.jpg",
+          "sha256": "c33fe46a1ec01822ee615aed174225fec8db0a898461f545ae3885ea5a58bffe"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-09_18",
+      "at": "2026-12-09T18:14:00-03:00",
+      "kind": "STORY",
+      "title": "Dá para escolher um carro usado?",
+      "caption": "",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-09-18-story.jpg",
+          "sha256": "8df22d4b15cd0692d6044a20559f45db6b28d1efc61c515c7636123bd748c71b"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-10_10",
+      "at": "2026-12-10T10:14:00-03:00",
+      "kind": "FEED",
+      "title": "Quer vender sua cota?",
+      "caption": "Tem uma cota contemplada e está avaliando a venda? Reúna o contrato e o extrato da cota, confirme o saldo e pergunte à administradora como funciona a transferência. A cessão depende da anuência da administradora.\n\nEnvie COTA no Direct para conversar sobre a transferência.\n\n#AFCrédito #Consórcio #CartaContemplada",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-10-10-feed.jpg",
+          "sha256": "44e8eef06aa91d77f010d4d2b7d4260d34d8d2ce86ae0820d89ebed16258fc46"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-12_14",
+      "at": "2026-12-12T14:14:00-03:00",
+      "kind": "FEED",
+      "title": "Uma picape para o seu trabalho?",
+      "caption": "Pense no peso da carga, nas estradas que percorre e na frequência de uso antes de escolher uma picape. Se a troca pode ser planejada, conheça as opções de consórcio para a sua faixa de valor.\n\nLink na bio.\n\n#AFCrédito #Consórcio #PlanejamentoFinanceiro",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-12-14-feed.jpg",
+          "sha256": "8192db0a4de6c2d29fb6d6d9b6b977e07cd520e537d054076ae218279c8370c2"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-12_18",
+      "at": "2026-12-12T18:14:00-03:00",
+      "kind": "STORY",
+      "title": "Quando a franquia entra na conta?",
+      "caption": "",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-12-18-story.jpg",
+          "sha256": "a53d6221f143f39ece07194d7421e412defd30e2fc61e572960c721bd95c0373"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-14_10",
+      "at": "2026-12-14T10:14:00-03:00",
+      "kind": "FEED",
+      "title": "O carro é parte do contrato.",
+      "caption": "Se o carro for dado em garantia, ele pode ser retomado em caso de inadimplência, conforme o contrato e a legislação. Avalie quanto a parcela compromete do orçamento e como você lidaria com uma queda na renda.\n\nTire suas dúvidas no link da bio.\n\n#AFCrédito #GarantiaDeVeículo #CréditoConsciente",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-14-10-feed.jpg",
+          "sha256": "ba6e18086f4e96c1cb61f17e827012685915068f447e7855256f198dec5582e0"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-14_18",
+      "at": "2026-12-14T18:14:00-03:00",
+      "kind": "STORY",
+      "title": "Quem depende da sua renda?",
+      "caption": "",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-14-18-story.jpg",
+          "sha256": "f9290edc9b5799181dda1c5d03675b7cf857e9c21c46c5e60a7d47e9e2b4b9b5"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-15_14",
+      "at": "2026-12-15T14:14:00-03:00",
+      "kind": "FEED",
+      "title": "Seguro residencial",
+      "caption": "🏠 As férias começam com planejamento. E a proteção da sua casa também deve fazer parte dele. O seguro residencial pode oferecer diferentes coberturas e serviços para ajudar você a lidar com imprevistos. Aproveite seus momentos de descanso com mais tranquilidade.\n\n📲 Envie CASA no direct e conheça nossas soluções.\n\n#AFSeguros #SeguroResidencial #MinhaCasa #Seguros #Férias",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-15-14-feed.jpg",
+          "sha256": "54ed9ed6b54d4621ffdedfbafa42ae194b8a0defc696f512f47156d48c98f6a6"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-16_10",
+      "at": "2026-12-16T10:14:00-03:00",
+      "kind": "CAROUSEL",
+      "title": "Usar a carta no lance muda quanto sobra.",
+      "caption": "Quando o grupo permite lance embutido, parte da carta é destinada ao lance se houver contemplação por essa oferta. Simule o crédito que sobraria e confira se ele ainda atende à compra.\n\nTire dúvidas pelo link da bio.\n\n#AFCrédito #Consórcio #PlanejamentoFinanceiro",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-16-10-feed.jpg",
+          "sha256": "f47d70d468e3d03312f955cf9c7731aab0e1d0db9e7f16d068e12432c2eab5f4"
+        },
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-16-10-feed-2.jpg",
+          "sha256": "e9a4deb71179aae2bd7758b743279d3b51eda0ebfb8a406a9f10d4dd8638fbe7"
+        },
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-16-10-feed-3.jpg",
+          "sha256": "3a2cf41e1ad7d4785d7965d175e9a6e71ad94a0ebe1bbcd275124b6225818bed"
+        },
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-16-10-feed-4.jpg",
+          "sha256": "c1341d1c047ffeb8e63a9d4d45d315151e44e0e668cfac5b102955790c4faefb"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-16_18",
+      "at": "2026-12-16T18:14:00-03:00",
+      "kind": "STORY",
+      "title": "Moto para fazer entregas?",
+      "caption": "",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-16-18-story.jpg",
+          "sha256": "40d2e29b74a3041a981a263601768da1fcf1cd663b97c91a30b5e8095c5712fe"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-17_18",
+      "at": "2026-12-17T18:14:00-03:00",
+      "kind": "STORY",
+      "title": "Pronto para a análise do carro?",
+      "caption": "",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-17-18-story.jpg",
+          "sha256": "3fda199e6442aa3ca6b4f707ecee918dcb7fc152804043eb4a3eb25eba3bd7a3"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-18_14",
+      "at": "2026-12-18T14:14:00-03:00",
+      "kind": "FEED",
+      "title": "Seguro viagem",
+      "caption": "✈️ Passagens compradas, malas prontas e roteiro definido. Mas e o seguro viagem? Dependendo do plano contratado, ele pode oferecer assistência médica, proteção relacionada à bagagem e outros serviços durante sua viagem. Inclua a proteção no seu planejamento e aproveite melhor cada destino.\n\n📲 Envie VIAGEM no direct e conheça suas opções.\n\n#AFSeguros #SeguroViagem #Férias #Viajar #Turismo",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-18-14-feed.jpg",
+          "sha256": "bf9410cca405f163159a62ebf3a3504194c1605460c52e7dbb658c4f3983b67c"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-18_18",
+      "at": "2026-12-18T18:14:00-03:00",
+      "kind": "STORY",
+      "title": "Vai construir em 2027?",
+      "caption": "",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-18-18-story.jpg",
+          "sha256": "be6eb2ed6e32152ee200a6a9ffabafc62e766334ab12be91a77d922b86da7842"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-19_10",
+      "at": "2026-12-19T10:14:00-03:00",
+      "kind": "CAROUSEL",
+      "title": "Recebeu uma oferta de cota?",
+      "caption": "Confirme diretamente com a administradora o titular da cota, a contemplação, o saldo devedor e as regras de transferência. Use um canal que você encontrou por conta própria no site da instituição.\n\nTire suas dúvidas pelo link da bio.\n\n#AFCrédito #Consórcio #PlanejamentoFinanceiro",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-19-10-feed.jpg",
+          "sha256": "1156cf7152fe5e4f8ea937b0f2c5f7cca6960dc877abc4fd8a9adc4795c06faa"
+        },
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-19-10-feed-2.jpg",
+          "sha256": "6a85d955f42fc4fe8f08c6722bc0d69db0bb4e1211639c6c5d41aa0aca1d58a5"
+        },
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-19-10-feed-3.jpg",
+          "sha256": "fd4cc1b3a4df2264c382023fab117013f3a64cdb9b627bd585b4e03c74b87019"
+        },
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-19-10-feed-4.jpg",
+          "sha256": "c9b552ac244b9e11d5f3197eb56bce23d55532777eab34e6271b4b89b4e94c7e"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-19_18",
+      "at": "2026-12-19T18:14:00-03:00",
+      "kind": "STORY",
+      "title": "Qual projeto vem primeiro?",
+      "caption": "",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-19-18-story.jpg",
+          "sha256": "890fbbf9cab8cbe33b7df7aafcf6f98410c3932c04945074166b18e3656e5f31"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-20_18",
+      "at": "2026-12-20T18:14:00-03:00",
+      "kind": "STORY",
+      "title": "Vai fazer conexão em outro país?",
+      "caption": "",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-20-18-story.jpg",
+          "sha256": "216ae538fd36cb61556410647dc90484f69c60af7c2f0563e64a2d8cc890869c"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-23_14",
+      "at": "2026-12-23T14:14:00-03:00",
+      "kind": "CAROUSEL",
+      "title": "A parcela pode mudar ao longo do grupo.",
+      "caption": "Leia como o contrato define a atualização do crédito e das parcelas. Entenda o índice ou critério usado e teste seu orçamento com uma prestação maior. Quer ajuda para localizar essa informação na proposta?\n\nLink na bio.\n\n#AFCrédito #Consórcio #PlanejamentoFinanceiro",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-23-14-feed.jpg",
+          "sha256": "53dff7da5cae395ba8fc2d4c0c8da7a38e7a9996f8a2ca8f99600fa2d420f972"
+        },
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-23-14-feed-2.jpg",
+          "sha256": "f4be6513d3e3cb5c228da2223a81e0321736ff424e73758c50c730df84097629"
+        },
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-23-14-feed-3.jpg",
+          "sha256": "d64eaa7ffacdfccf2d46e3a0163c80daf2adff33f7b1cde5d8246a4a3b5e2c8e"
+        },
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-23-14-feed-4.jpg",
+          "sha256": "ad5052b0271982016559409560e46c70b1db4084bfc81a9302edc5b8c8194f77"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-23_18",
+      "at": "2026-12-23T18:14:00-03:00",
+      "kind": "STORY",
+      "title": "A proposta chegou pelo Direct?",
+      "caption": "",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-23-18-story.jpg",
+          "sha256": "b82eaba3619739e9da42e0ca9a8277a567323d897d98e28ba40263e45f05e82d"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-24_10",
+      "at": "2026-12-24T10:14:00-03:00",
+      "kind": "REEL",
+      "title": "Te pediram a senha do Meu INSS?",
+      "caption": "Se alguém pedir a sua senha do Gov.br ou um código recebido por SMS para liberar crédito, interrompa a conversa. Procure o canal oficial da instituição por conta própria.\n\nCompartilhe este lembrete com quem usa o Meu INSS.\n\n#AFCrédito #ConsignadoINSS #CréditoConsciente",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-24-10.mp4",
+          "sha256": "dca4a68b2273bc067bb3375aad251915c4ea4d6c5110a938a8240b298b6a002d"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-25_10",
+      "at": "2026-12-25T10:14:00-03:00",
+      "kind": "FEED",
+      "title": "Natal AF Crédito",
+      "caption": "Que neste Natal não faltem amor, esperança e bons momentos ao lado de quem realmente importa. Agradecemos a confiança de cada cliente que faz parte da nossa história. Desejamos a você e sua família um Natal repleto de paz, união e felicidade.\n\nCom carinho, equipe AF Crédito.\n\n#AFCrédito #FelizNatal #Natal2026 #Gratidão",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-25-10-feed.jpg",
+          "sha256": "095f427a625e445d0cbe4a1f15b5374142daea8c358cda9d68d9a4a019d209f9"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-25_18",
+      "at": "2026-12-25T18:14:00-03:00",
+      "kind": "STORY",
+      "title": "O nosso abraço vai para a sua família.",
+      "caption": "",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-25-18-story.jpg",
+          "sha256": "9eec5b7f948f9074c8a3790b1971587a9794716397dd19de6dc19eaa276a39e6"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-26_18",
+      "at": "2026-12-26T18:14:00-03:00",
+      "kind": "STORY",
+      "title": "Alguém te ligou oferecendo crédito?",
+      "caption": "",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-26-18-story.jpg",
+          "sha256": "e89fbcd761f6540efc7d0b938be40675c3d44731b122fac472fdc7c96410b29c"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-27_14",
+      "at": "2026-12-27T14:14:00-03:00",
+      "kind": "FEED",
+      "title": "Dá para usar o consórcio na reforma?",
+      "caption": "Se o projeto é reformar, consulte a administradora para saber se o plano permite esse uso do crédito e quais documentos são exigidos. Um orçamento da obra ajuda a medir o valor antes da conversa.\n\nLink na bio.\n\n#AFCrédito #Consórcio #PlanejamentoFinanceiro",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-27-14-feed.jpg",
+          "sha256": "c0c1dd4a26b61a5ec0da7b79a91fb118d05f2a60b1004a7313567b57df97250b"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-27_18",
+      "at": "2026-12-27T18:14:00-03:00",
+      "kind": "STORY",
+      "title": "Qual é o tamanho da próxima moto?",
+      "caption": "",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-27-18-story.jpg",
+          "sha256": "068699e238e84c14a1f06d1668f3f136cff01dbf396a1704fcb9bd562c949deb"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-28_10",
+      "at": "2026-12-28T10:14:00-03:00",
+      "kind": "FEED",
+      "title": "Sua frota precisa crescer em 2027?",
+      "caption": "Estime quantos veículos a empresa precisa e quando eles devem estar em operação. Se houver flexibilidade de prazo, compare opções de consórcio e considere a parcela no fluxo de caixa.\n\nAcesse o link da bio.\n\n#AFCrédito #Consórcio #PlanejamentoFinanceiro",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-28-10-feed.jpg",
+          "sha256": "27e7eebdf024132de968ebceacfb8d94b4dc0c5995d17d82dd2f3f8023d02dd3"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-29_14",
+      "at": "2026-12-29T14:14:00-03:00",
+      "kind": "FEED",
+      "title": "Trabalha com carteira assinada?",
+      "caption": "Se trabalha com carteira assinada e está pesquisando crédito, comece confirmando se a modalidade está disponível para o seu vínculo. A contratação depende das regras do produto e da análise da instituição.\n\nProcure a AF Crédito no link da bio.\n\n#AFCrédito #CréditoCLT #CarteiraAssinada",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-29-14-feed.jpg",
+          "sha256": "f9329b4ee3c6756e3d8d273e2f115b1d8c930348567b4864855c65d869886030"
+        }
+      ]
+    },
+    {
+      "id": "dec2026_2026-12-31_18",
+      "at": "2026-12-31T18:14:00-03:00",
+      "kind": "STORY",
+      "title": "Feliz 2027, Vale do Ribeira.",
+      "caption": "",
+      "media": [
+        {
+          "path": "docs/media/piloto-dezembro-2026/2026-12-31-18-story.jpg",
+          "sha256": "3aaf59a175140cbba8700312bcc539652739e8b9068578515beb3e3c51f74890"
+        }
+      ]
+    }
+  ]
+}

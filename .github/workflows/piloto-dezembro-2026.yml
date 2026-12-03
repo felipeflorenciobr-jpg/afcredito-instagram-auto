@@ -1,0 +1,56 @@
+name: Instagram AF — piloto orgânico de dezembro 2026
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/piloto-dezembro-2026.yml'
+      - 'publicar_piloto_dezembro.py'
+      - 'campanhas/piloto_dezembro_2026.json'
+      - 'docs/media/piloto-dezembro-2026/**'
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [check, validate]
+        default: check
+  schedule:
+    # São Paulo: 10h14, 14h14 e 18h14. Novas tentativas de início 27 e 50 min depois.
+    - cron: '14,41 13,17,21 4-31 12 *'
+    - cron: '4 14,18,22 4-31 12 *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: af-credito-publication
+  cancel-in-progress: false
+
+jobs:
+  piloto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Instalar dependências e configurar registro
+        run: |
+          python -m pip install -r requirements.txt
+          git config user.name 'AF Crédito Automação'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+      - name: Verificar ou publicar o piloto
+        env:
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          PUBLISH_ENABLED: ${{ vars.PUBLISH_ENABLED }}
+          GRAPH_API_VERSION: 'v26.0'
+          MODE: ${{ inputs.mode }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" = schedule ]; then
+            MODE=publish
+          fi
+          python publicar_piloto_dezembro.py "${MODE:-check}"
