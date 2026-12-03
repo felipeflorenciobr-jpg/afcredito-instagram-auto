@@ -239,7 +239,17 @@ def preflight(items):
             if attempt == 3:
                 raise
             time.sleep(12)
-    print(f'MIDIAS_OK: {len(media)} arquivos públicos conferidos. Nenhuma publicação enviada.', flush=True)
+    print(f'MIDIAS_OK: {len(media)} arquivos públicos conferidos.', flush=True)
+
+    samples = {kind: next(item for item in items if item['kind'] == kind) for kind in EXPECTED}
+
+    def sample_container(item):
+        urls = [online_media(entry, revision) for entry in item['media']]
+        create_container(api, account, item, urls)
+        print(f'FORMATO_ACEITO_PELA_META: {item["kind"]}. Contêiner de teste, nenhuma publicação enviada.', flush=True)
+
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        list(pool.map(sample_container, samples.values()))
 
 
 def eligible(items, history, clock):
