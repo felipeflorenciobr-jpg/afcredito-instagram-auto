@@ -11,12 +11,21 @@ on:
     inputs:
       mode:
         type: choice
-        options: [check, validate]
+        options: [check, validate, recover]
         default: check
+      post_id:
+        description: 'ID de uma publicação vencida hoje para recuperação'
+        required: false
+        type: string
   schedule:
-    # São Paulo: 10h14, 14h14 e 18h14. Novas tentativas de início 27 e 50 min depois.
-    - cron: '14,41 13,17,21 4-31 12 *'
-    - cron: '4 14,18,22 4-31 12 *'
+    # Horários em UTC. Brasília: 10h14, 14h14 e 18h14.
+    - cron: '14 13 * 12 *'
+    - cron: '14 17 * 12 *'
+    - cron: '14 21 * 12 *'
+    # Segunda tentativa 35 minutos depois. O calendário decide o que está vencido.
+    - cron: '49 13 * 12 *'
+    - cron: '49 17 * 12 *'
+    - cron: '49 21 * 12 *'
 
 permissions:
   contents: write
@@ -48,9 +57,14 @@ jobs:
           PUBLISH_ENABLED: ${{ vars.PUBLISH_ENABLED }}
           GRAPH_API_VERSION: 'v26.0'
           MODE: ${{ inputs.mode }}
+          POST_ID: ${{ inputs.post_id }}
           EVENT: ${{ github.event_name }}
         run: |
           if [ "$EVENT" = schedule ]; then
             MODE=publish
           fi
-          python publicar_piloto_dezembro.py "${MODE:-check}"
+          if [ "${MODE:-check}" = recover ]; then
+            python publicar_piloto_dezembro.py recover --post-id "$POST_ID"
+          else
+            python publicar_piloto_dezembro.py "${MODE:-check}"
+          fi

@@ -262,18 +262,32 @@ def eligible(items, history, clock):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument('mode', choices=('validate', 'check', 'publish'))
-    mode = parser.parse_args().mode
+    parser.add_argument('mode', choices=('validate', 'check', 'publish', 'recover'))
+    parser.add_argument('--post-id')
+    args = parser.parse_args()
+    mode = args.mode
     items = validate()
     if mode == 'check':
         preflight(items)
-    if mode != 'publish':
+    if mode not in ('publish', 'recover'):
         return
     if os.getenv('GITHUB_REF') != 'refs/heads/main' or os.getenv('PUBLISH_ENABLED') != 'true':
         raise RuntimeError('Publicação bloqueada pelas configurações do repositório.')
     history = read(LEDGER) if LEDGER.exists() else {}
     clock = datetime.now(ZONE)
-    for item in eligible(items, history, clock):
+    due = eligible(items, history, clock)
+    if mode == 'recover':
+        item = next((item for item in items if item['id'] == args.post_id), None)
+        if item is None or scheduled(item).date() != clock.date() or scheduled(item) > clock:
+            raise RuntimeError('Informe uma publicação do calendário que já venceu hoje.')
+        key = item['id']
+        if key in history:
+            print(f'Recuperação ignorada porque já consta no registro: {key} {history[key]["status"]}.', flush=True)
+            return
+        due = [item]
+    if not due:
+        print('Nenhuma publicação elegível neste horário.', flush=True)
+    for item in due:
         publish(item, history, project_revision())
 
 
