@@ -23,7 +23,9 @@ PAGES = 'https://felipeflorenciobr-jpg.github.io/afcredito-instagram-auto'
 MEDIA_PREFIX = 'docs/media/piloto-dezembro-2026/'
 FIRST = '2026-12-04'
 LAST = '2026-12-31'
-EXPECTED = {'FEED': 12, 'CAROUSEL': 3, 'REEL': 1, 'STORY': 16}
+EXPECTED = {'FEED': 52, 'CAROUSEL': 3, 'REEL': 1, 'STORY': 28}
+# Os dois horários de feed mudam só em 7/12 para distribuir os posts após a ativação.
+ADJUSTED_FEED_SLOTS = {'2026-12-07': {'15:05': '10', '16:30': '14'}}
 
 
 def read(path):
@@ -49,19 +51,22 @@ def validate():
         raise ValueError('Total por formato divergente do piloto autorizado.')
     seen = set()
     used = set()
-    weekly = Counter()
+    daily = Counter()
     for item in items:
         date = scheduled(item)
         kind = item['kind']
         slot = date.strftime('%H:%M')
         is_story = kind == 'STORY'
-        expected_slot = ('18:14',) if is_story else ('10:14', '14:14')
-        if not FIRST <= date.date().isoformat() <= LAST or slot not in expected_slot:
+        local_day = date.date().isoformat()
+        expected_slots = {'18:14': '18'} if is_story else ADJUSTED_FEED_SLOTS.get(
+            local_day, {'10:14': '10', '14:14': '14'}
+        )
+        if not FIRST <= local_day <= LAST or slot not in expected_slots:
             raise ValueError(f'Data ou horário inesperado em {item["id"]}.')
-        if item['id'] != f'dec2026_{date:%Y-%m-%d}_{date:%H}' or item['id'] in seen:
+        if item['id'] != f'dec2026_{local_day}_{expected_slots[slot]}' or item['id'] in seen:
             raise ValueError('Identificador de publicação inválido ou repetido.')
         seen.add(item['id'])
-        weekly[((date.day - 4) // 7, is_story)] += 1
+        daily[local_day, is_story] += 1
         if bool(item['caption']) == is_story or len(item['caption']) > 2200:
             raise ValueError(f'Legenda inválida em {item["id"]}.')
         if len(item['media']) != (4 if kind == 'CAROUSEL' else 1):
@@ -80,9 +85,9 @@ def validate():
                     image.load()
                     if image.format != 'JPEG' or image.mode != 'RGB' or image.size != (1080, 1920 if is_story else 1350):
                         raise ValueError(f'Tamanho ou formato incorreto em {path}.')
-    if len(weekly) != 8 or set(weekly.values()) != {4}:
-        raise ValueError('O piloto deve ter quatro publicações de feed e quatro Stories por semana.')
-    print('PILOTO_VALIDADO: 32 publicações e 41 arquivos conferidos.', flush=True)
+    if len(daily) != 56 or any(total != (1 if is_story else 2) for (_, is_story), total in daily.items()):
+        raise ValueError('Cada dia deve ter dois posts de feed e um Story.')
+    print(f'CALENDARIO_VALIDADO: {len(items)} publicações e {len(used)} arquivos conferidos.', flush=True)
     return items
 
 

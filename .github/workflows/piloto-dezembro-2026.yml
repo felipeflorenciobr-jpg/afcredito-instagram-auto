@@ -26,6 +26,9 @@ on:
     - cron: '49 13 * 12 *'
     - cron: '49 17 * 12 *'
     - cron: '49 21 * 12 *'
+    # Segundo feed de 7/12: 16h30 de Brasília, com nova tentativa às 16h52.
+    - cron: '30 19 7 12 *'
+    - cron: '52 19 7 12 *'
 
 permissions:
   contents: write
