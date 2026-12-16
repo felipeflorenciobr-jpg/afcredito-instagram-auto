@@ -504,7 +504,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-16-14-feed.jpg",
-          "sha256": "a559d6650c2b1627988fe143d3ea0ccc19386f67042c6e910843fcf5b9da8958"
+          "sha256": "f07f404c70bbde87b1820437a71970a328cfbca042a94842a45c33264687ec49"
         }
       ]
     },
@@ -517,7 +517,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-16-18-story.jpg",
-          "sha256": "40d2e29b74a3041a981a263601768da1fcf1cd663b97c91a30b5e8095c5712fe"
+          "sha256": "b4d731a574827c4d56c10d9e4d8c59b805ccf1aa7cc6c13e0cdbb9e83769d531"
         }
       ]
     },
@@ -530,7 +530,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-17-10-feed.jpg",
-          "sha256": "2924e25c5d3fc00489c0fba1eace0de7d04c73cd2c7bed04250ceff3d5c83caa"
+          "sha256": "0ede21d873b1e681219ca20608fa0f6b9006d1d5253431b25effa75bd1bc3458"
         }
       ]
     },
@@ -543,7 +543,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-17-14-feed.jpg",
-          "sha256": "3c8987bfa662e44c66ee554d07463f4c530210fdc528adbc4f2a57ecba1ea018"
+          "sha256": "43258f3e9f6bcaee0d41f2850296184fbdc9ef859138ab9501b4f0a80d4fa8a4"
         }
       ]
     },
@@ -556,7 +556,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-17-18-story.jpg",
-          "sha256": "3fda199e6442aa3ca6b4f707ecee918dcb7fc152804043eb4a3eb25eba3bd7a3"
+          "sha256": "d792bf15c9fc673e70cb80c91fda50ce4babf6a61a45e028d331d69505bc5030"
         }
       ]
     },
@@ -569,7 +569,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-18-10-feed.jpg",
-          "sha256": "d0ce6f8c1534462db49eccca858001104c74db5fe3e1bc86b421fedf2073daaf"
+          "sha256": "667d4b03bc7d6a349eb758c11bd4f5a9a38c7a4aeccf3500d8808de868b28231"
         }
       ]
     },
@@ -582,7 +582,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-18-14-feed.jpg",
-          "sha256": "bf9410cca405f163159a62ebf3a3504194c1605460c52e7dbb658c4f3983b67c"
+          "sha256": "5320f584c0dadb7f400f69146a176d84a1b1a92c2270c8be63759011c594a3ac"
         }
       ]
     },
@@ -595,7 +595,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-18-18-story.jpg",
-          "sha256": "be6eb2ed6e32152ee200a6a9ffabafc62e766334ab12be91a77d922b86da7842"
+          "sha256": "5e2010e307cf432e9764c1da33e1f98c109a5b7bd77c83839c07f46530bf9099"
         }
       ]
     },
@@ -608,19 +608,19 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-19-10-feed.jpg",
-          "sha256": "1156cf7152fe5e4f8ea937b0f2c5f7cca6960dc877abc4fd8a9adc4795c06faa"
+          "sha256": "f73ab39fbbe700ccbad6bd8cabe49a5147dbcb4f846b4780de2fed9ae9db3d5b"
         },
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-19-10-feed-2.jpg",
-          "sha256": "6a85d955f42fc4fe8f08c6722bc0d69db0bb4e1211639c6c5d41aa0aca1d58a5"
+          "sha256": "8bcd8a046bcc2527fead825ae0cd79bcaa4b481de31a74fbe78d89a31c29b502"
         },
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-19-10-feed-3.jpg",
-          "sha256": "fd4cc1b3a4df2264c382023fab117013f3a64cdb9b627bd585b4e03c74b87019"
+          "sha256": "3f1bb2271c24ddd2f450c41c0c4e690b52bf937b855bfdbe280ac90c1ee4c23b"
         },
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-19-10-feed-4.jpg",
-          "sha256": "c9b552ac244b9e11d5f3197eb56bce23d55532777eab34e6271b4b89b4e94c7e"
+          "sha256": "21b9127e416e43e4b374f698193a359bf9d054f9d5bbe4c427feaa56018e108b"
         }
       ]
     },
@@ -633,7 +633,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-19-14-feed.jpg",
-          "sha256": "6e0c1f758571d1bea9b5eb1410cd28bbb6480bcd6292e6419610dd92e6991333"
+          "sha256": "d99d9d3b73d54765b1bd065834ddef9421dc97d3215a0c49be1c5b282cfa5a92"
         }
       ]
     },
@@ -646,7 +646,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-19-18-story.jpg",
-          "sha256": "2f1cb98031f0fff0b67de80f43b0a785764350242f4254769cf71c19df08df04"
+          "sha256": "a04e4ece05e8c27f55f33f5daf58443496548c303af14743d6379abc71666549"
         }
       ]
     },
@@ -659,7 +659,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-20-10-feed.jpg",
-          "sha256": "b592ab0140f63d1f540324b680af14c983b7d9c6c3d273e32cbe25820625d65b"
+          "sha256": "b9e214ba6486bd21dccfcd482fd4ad2db4799904db84f7b597a3009b35663d38"
         }
       ]
     },
@@ -672,7 +672,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-20-14-feed.jpg",
-          "sha256": "c7db450361dc58dcfe53959e4d843bd81cfb929d66ead1818e0ff398f4112abc"
+          "sha256": "f24d2a46ebf62699e98b4eaba740f43f7f5d3498685f678b5e4acd46ac85ea7f"
         }
       ]
     },
@@ -685,7 +685,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-20-18-story.jpg",
-          "sha256": "216ae538fd36cb61556410647dc90484f69c60af7c2f0563e64a2d8cc890869c"
+          "sha256": "e142544e38575477c2f6b4c30d84bda983e803fa99a3ce9211618f3bf77490c7"
         }
       ]
     },
@@ -698,7 +698,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-21-10-feed.jpg",
-          "sha256": "f0ccc7396a49a39310740d0cdcc60c16bab763a580aaf6642ec9436d01198058"
+          "sha256": "9695bc0490300b7ab743dd391ca678031b3970dc994f5ebafd230ce53a642c7e"
         }
       ]
     },
@@ -711,7 +711,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-21-14-feed.jpg",
-          "sha256": "404b96c123599cac756036b8dc0d7ca6b0c96ea008a2dec8adbd24c715d86dbf"
+          "sha256": "d34a696e6252af250a58ba770f3b58e0bc65ea72377afb9840cd8e660bcbbae1"
         }
       ]
     },
@@ -724,7 +724,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-21-18-story.jpg",
-          "sha256": "e37072652a6074f84a1d98d4042d6d6c2ada1de7f9494eb5ee186be07147addd"
+          "sha256": "3ba5c410b82d2c000d2f7073166fd9193245602106923e8420e1b925e022f562"
         }
       ]
     },
@@ -737,7 +737,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-22-10-feed.jpg",
-          "sha256": "3cf17d0ec43798ee7655720f1f3a72627975de88483c70a82794441ebd4590b5"
+          "sha256": "177dad73da5631def25ed29c8d7e643a4fc23339d92da46a05c918e0ec7459ea"
         }
       ]
     },
@@ -750,7 +750,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-22-14-feed.jpg",
-          "sha256": "83e8bc360f8a8b93849e62a4d9fce4d201e2229b83d007b649d872cd29bbcb22"
+          "sha256": "ccced4f91b11222f528c915f30ca5b17afd73511ce39a94edb4198e3791a6d82"
         }
       ]
     },
@@ -763,7 +763,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-22-18-story.jpg",
-          "sha256": "81ae3befe1c141ffcd2645ace0d710543b9ef795ad2601cda7bdcab9a01976fe"
+          "sha256": "f2147f87b329f43a01aa6a2f7c3562aa6996272571293525b0221808f73e48ac"
         }
       ]
     },
@@ -776,7 +776,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-23-10-feed.jpg",
-          "sha256": "80a756366d0dbaa6dc3d60169f06b813564bd93cd41be1172d7b08867f48b0c2"
+          "sha256": "9157338df06164a6491b5be10bd0bf94d4c8e4ef534e60374823e9459b174329"
         }
       ]
     },
@@ -789,19 +789,19 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-23-14-feed.jpg",
-          "sha256": "53dff7da5cae395ba8fc2d4c0c8da7a38e7a9996f8a2ca8f99600fa2d420f972"
+          "sha256": "8ee7fb4ffd4600f5eeccc7ebf2c5ad90eb0bf1e04b1b0dcb5d8582f2559fe07c"
         },
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-23-14-feed-2.jpg",
-          "sha256": "f4be6513d3e3cb5c228da2223a81e0321736ff424e73758c50c730df84097629"
+          "sha256": "e6d868788a98617baa8261b6ee52f6bcc147c0bbed7e11c8fc53c7aa10209f01"
         },
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-23-14-feed-3.jpg",
-          "sha256": "d64eaa7ffacdfccf2d46e3a0163c80daf2adff33f7b1cde5d8246a4a3b5e2c8e"
+          "sha256": "1a737e64956b64ece9dcc0b5cf2e1b299fa53bb94fa792c772a275915f49972b"
         },
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-23-14-feed-4.jpg",
-          "sha256": "ad5052b0271982016559409560e46c70b1db4084bfc81a9302edc5b8c8194f77"
+          "sha256": "9731d6c553c5abed70aab4024f83474969716b0fa67e645369166f6e6ae0b70e"
         }
       ]
     },
@@ -814,7 +814,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-23-18-story.jpg",
-          "sha256": "b82eaba3619739e9da42e0ca9a8277a567323d897d98e28ba40263e45f05e82d"
+          "sha256": "7d96fdfdfa135d7bc96d1f5da5beb0c8d0892af0336fb3aebfe777f900bebd63"
         }
       ]
     },
@@ -827,7 +827,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-24-10.mp4",
-          "sha256": "dca4a68b2273bc067bb3375aad251915c4ea4d6c5110a938a8240b298b6a002d"
+          "sha256": "19c38a2d3d6c50b31f3bdceba0882375282a8c67ed80ffd28813f1eeb89913ed"
         }
       ]
     },
@@ -840,7 +840,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-24-14-feed.jpg",
-          "sha256": "0208532065e17faa7fb2962efaec64b30c1aa3faf98a25486e8700169a666ba8"
+          "sha256": "606d83b80dbabdff9290669eb52250666b3015d02aaac95e352db2cbfd6f21e4"
         }
       ]
     },
@@ -853,7 +853,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-24-18-story.jpg",
-          "sha256": "d08925ee6da5963e67e56f636a1cb65751ff86868e45786e33a98eb2d56726af"
+          "sha256": "76357ef19760717d3e329435d453ca19a6d8866cffa616fdc022acf156ec32b1"
         }
       ]
     },
@@ -866,7 +866,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-25-10-feed.jpg",
-          "sha256": "095f427a625e445d0cbe4a1f15b5374142daea8c358cda9d68d9a4a019d209f9"
+          "sha256": "a7ca6b0614aae2da747754c194c1b9012b0a3f85d2340a269ca26b11d276fac6"
         }
       ]
     },
@@ -879,7 +879,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-25-14-feed.jpg",
-          "sha256": "33f370b5fa40d2e14824a903f0baa96e1a91c43e93c5bf4fa8a885c5aa666a0b"
+          "sha256": "8d665865a653106495d84e7dd1de25edbb8776185178ce3de90e6be5c52aa1f2"
         }
       ]
     },
@@ -892,7 +892,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-25-18-story.jpg",
-          "sha256": "9eec5b7f948f9074c8a3790b1971587a9794716397dd19de6dc19eaa276a39e6"
+          "sha256": "7c5a593fc37a0e9f727b9206dd535257a16842e636a0999dac6e630508d2fdd5"
         }
       ]
     },
@@ -905,7 +905,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-26-10-feed.jpg",
-          "sha256": "520a8c87023b93b3a0c27968ad27d4fc1e58a895231e2ad33e8aaf166c036b67"
+          "sha256": "965d998c8b84654a12c6b5f423c402ed7b97a3d8d835b43abdb83644294ed4cc"
         }
       ]
     },
@@ -918,7 +918,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-26-14-feed.jpg",
-          "sha256": "6f9bf2abcae9968d15b6e5c7ccf15ab2e80986a6c7bc66efdd330886707cc97d"
+          "sha256": "1745ef91b24d129bbba16a4c6a5bcda9c3891340aa3fec36ed8a0b2715956f73"
         }
       ]
     },
@@ -931,7 +931,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-26-18-story.jpg",
-          "sha256": "e89fbcd761f6540efc7d0b938be40675c3d44731b122fac472fdc7c96410b29c"
+          "sha256": "bbd8f625a4a743941102e5b6ac37795be0bcf84f3f1bf0bcfadb322bb9cb3c1e"
         }
       ]
     },
@@ -944,7 +944,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-27-10-feed.jpg",
-          "sha256": "d5abe5340a5114798afb687f5d41d2b6798e0b404c86f75728ba256d5f84d2a1"
+          "sha256": "59a6778bc77d1ec9eaf3d5f7543c4c5e84802dd08d11d6ef36102853352f5669"
         }
       ]
     },
@@ -957,7 +957,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-27-14-feed.jpg",
-          "sha256": "c0c1dd4a26b61a5ec0da7b79a91fb118d05f2a60b1004a7313567b57df97250b"
+          "sha256": "ecfb0d287ffd34b4516bc243a83cb587b8ccc63116d17e82917c6a860221e9d4"
         }
       ]
     },
@@ -970,7 +970,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-27-18-story.jpg",
-          "sha256": "068699e238e84c14a1f06d1668f3f136cff01dbf396a1704fcb9bd562c949deb"
+          "sha256": "4bfa877e292c636613d0b220375387aadd9fbdcfa4b7fcca4fa8bbd200ff7340"
         }
       ]
     },
@@ -983,7 +983,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-28-10-feed.jpg",
-          "sha256": "27e7eebdf024132de968ebceacfb8d94b4dc0c5995d17d82dd2f3f8023d02dd3"
+          "sha256": "e077093c5bf02d78839c64a916192385f1e3e525ca8365c5e6de765dbb124ceb"
         }
       ]
     },
@@ -996,7 +996,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-28-14-feed.jpg",
-          "sha256": "a72fa315e7ae99443ed419191e1c9da670912afab4099cdb0d0670790dea8c2f"
+          "sha256": "ad4999c13eec5af5e477f1fc778848cb429a3b89682fa21cb2b68876d855fa32"
         }
       ]
     },
@@ -1009,7 +1009,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-28-18-story.jpg",
-          "sha256": "b5792e4729ba93b51aa12034690f00d8b5abc867744deb4ec1cf4b8a56d8b052"
+          "sha256": "8bcf357a64791959d876ed85d252d8535482d86845cee88524f9ecab6c7bc71c"
         }
       ]
     },
@@ -1022,7 +1022,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-29-10-feed.jpg",
-          "sha256": "944dda7bb1be5626e7e7cffa76c76b30b8d25cc493bb003b629be52827f26949"
+          "sha256": "3d0513056499b2e0efcde6ab4ba14b1b4dec981850704af51465c02145fe48a5"
         }
       ]
     },
@@ -1035,7 +1035,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-29-14-feed.jpg",
-          "sha256": "f9329b4ee3c6756e3d8d273e2f115b1d8c930348567b4864855c65d869886030"
+          "sha256": "0c5523e6ce9e8252a4db79aa6fedc9bf1ca8823bc4ebe9b1493b4d2626ce3fbd"
         }
       ]
     },
@@ -1048,7 +1048,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-29-18-story.jpg",
-          "sha256": "a3dcef35109a7c91f525184bbc06af66a7b636f19dde7e9980c57255509ba869"
+          "sha256": "2a64f47754f31b2b13d945cea2275ef8b4f4d782ac3cb0dd760ac7a783f4c14b"
         }
       ]
     },
@@ -1061,7 +1061,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-30-10-feed.jpg",
-          "sha256": "e5ac4cb08ca14bd45eec486f5b825e44d3a4fad60e146a2742a4052b6f4d63c3"
+          "sha256": "e7a565f8ff1af71e12145abafeac74f861c483ce02071a88876ddd306994b36e"
         }
       ]
     },
@@ -1074,7 +1074,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-30-14-feed.jpg",
-          "sha256": "935ad3075f4b41e18acfecb73c0870e48b790452ec435bbcf8ef9506fa016039"
+          "sha256": "b594b13287ccb867be5e8afb6bb183f135f71f1f6c482a2886135f7c3c9f58e6"
         }
       ]
     },
@@ -1087,7 +1087,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-30-18-story.jpg",
-          "sha256": "6a78b7ee265c36cea63aa9e01071cf829ab5ad98d7f7914742e69c488288caaa"
+          "sha256": "63c7304d0eb463cac02a3fea561867f1236214ce8f6a2c08aed12855ba11759f"
         }
       ]
     },
@@ -1100,7 +1100,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-31-10-feed.jpg",
-          "sha256": "336c2c136b9dd288ebdddcb49d623713a4c2742ced6a223e64cf836c684286a1"
+          "sha256": "70b380baac6da53d33743ac0086593cf893175f89e28fdafd937f03a5338c51a"
         }
       ]
     },
@@ -1113,7 +1113,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-31-14-feed.jpg",
-          "sha256": "b53270998636cf07c38c7af5d1137eac6562fe2370666db2c3ca972086fb468a"
+          "sha256": "0e09a2480ec101e6263f4f964683f8051448adb81e2355a3ace4b6c240b6dcc0"
         }
       ]
     },
@@ -1126,7 +1126,7 @@
       "media": [
         {
           "path": "docs/media/piloto-dezembro-2026/2026-12-31-18-story.jpg",
-          "sha256": "3aaf59a175140cbba8700312bcc539652739e8b9068578515beb3e3c51f74890"
+          "sha256": "478258e00c35916e488be612a2e7a2a53d4dea3af95380ac1a2af8c363e8c012"
         }
       ]
     }
