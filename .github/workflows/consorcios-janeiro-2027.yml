@@ -1,0 +1,56 @@
+name: Instagram AF - Consórcios de janeiro de 2027
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/consorcios-janeiro-2027.yml'
+      - 'publicar_janeiro_2027.py'
+      - 'campanhas/janeiro_2027/2027-01-*.json'
+      - 'docs/media/consorcios-janeiro-2027/**'
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [check, validate, publish]
+        default: check
+  schedule:
+    # Brasília, no horário previsto e com duas conferências na janela de 110 minutos.
+    - cron: '14,49 13,17,21 * 1 *'
+    - cron: '26 14,18,22 * 1 *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: af-credito-publication
+  cancel-in-progress: false
+
+jobs:
+  janeiro:
+    if: github.ref == 'refs/heads/main' && github.repository == 'felipeflorenciobr-jpg/afcredito-instagram-auto'
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Preparar integração da AF
+        run: |
+          python -m pip install -r requirements.txt
+          git config user.name 'AF Crédito Automação'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+      - name: Verificar a conexão ou processar a fila
+        env:
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          PUBLISH_ENABLED: ${{ vars.PUBLISH_ENABLED }}
+          GRAPH_API_VERSION: 'v26.0'
+          MODE: ${{ inputs.mode }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+            MODE=publish
+          fi
+          python publicar_janeiro_2027.py "${MODE:-check}"
