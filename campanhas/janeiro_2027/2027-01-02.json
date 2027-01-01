@@ -1,0 +1,93 @@
+{
+  "account": "afcredito.valedoribeira",
+  "timezone": "America/Sao_Paulo",
+  "items": [
+    {
+      "id": "jan2027_2027-01-02_10",
+      "at": "2027-01-02T10:14:00-03:00",
+      "kind": "REEL",
+      "title": "Aluguel e parcela no mesmo mês?",
+      "caption": "Você conseguiria pagar o aluguel e a parcela do consórcio no mesmo mês?\n\nImagine R$ 1.400 de aluguel e uma parcela de R$ 1.000. São R$ 2.400 antes de mercado, luz e transporte. Quanto sobraria para um imprevisto?\n\nOs valores são fictícios. A contemplação ocorre por sorteio ou lance, sem data garantida. As condições dependem do grupo e do contrato.\n\nAgende sua avaliação com o Felipe em afcreditovaledoribeira.com.br\n\n#ConsorcioImobiliario #CasaPropria #ValeDoRibeira",
+      "approved": true,
+      "media": [
+        {
+          "path": "docs/media/consorcios-janeiro-2027/2027-01-02-10-01.mp4",
+          "sha256": "5f6ba48c4eb8e8786704a1b27fba69defdb4b3e7bda1445fa9363268668331e0"
+        }
+      ]
+    },
+    {
+      "id": "jan2027_2027-01-02_12",
+      "at": "2027-01-02T12:14:00-03:00",
+      "kind": "CAROUSEL",
+      "title": "Sua mudança tem data certa?",
+      "caption": "O dono do imóvel pediu uma data para fechar o negócio. E agora?\n\nAntes de assumir um compromisso, confira até quando pode ficar onde mora, quanto o vendedor pode esperar e qual seria a alternativa se a mudança atrasar.\n\nNo consórcio, a contemplação ocorre por sorteio ou lance, sem data garantida. Se você precisa mudar em um mês específico, vale comparar outras opções.\n\nAgende sua avaliação em afcreditovaledoribeira.com.br\n\n#ConsorcioImobiliario #Planejamento #ValeDoRibeira",
+      "approved": true,
+      "media": [
+        {
+          "path": "docs/media/consorcios-janeiro-2027/2027-01-02-12-01.jpg",
+          "sha256": "deaaf798d894332a65d83ec476f922e4aea8f9c9eaa9e68da3c63fabfeb17dee"
+        },
+        {
+          "path": "docs/media/consorcios-janeiro-2027/2027-01-02-12-02.jpg",
+          "sha256": "c41cea5821da09dba438212f31c7289d9b19f81d724192d92aa89f9ade95ff9f"
+        },
+        {
+          "path": "docs/media/consorcios-janeiro-2027/2027-01-02-12-03.jpg",
+          "sha256": "62a805e97388e676af503cd1636800b02e532a0251a73372a8b563e54547e4ad"
+        },
+        {
+          "path": "docs/media/consorcios-janeiro-2027/2027-01-02-12-04.jpg",
+          "sha256": "59cc5d5ca1f9be038d40550e8774ea87973277b2c92d9cdee912daa8846eff7f"
+        },
+        {
+          "path": "docs/media/consorcios-janeiro-2027/2027-01-02-12-05.jpg",
+          "sha256": "444453536ad1d30f7c1975e98ee24c35e2f587f726d28208607ea0b6766e69d4"
+        }
+      ]
+    },
+    {
+      "id": "jan2027_2027-01-02_15",
+      "at": "2027-01-02T15:14:00-03:00",
+      "kind": "FEED",
+      "title": "Duas parcelas iguais. Mesmo custo?",
+      "caption": "Duas propostas de consórcio chegam com a mesma parcela inicial. Por onde começar a comparar?\n\nConfira o valor da carta, quantas parcelas faltam e a taxa de administração total. Depois, veja como funciona o reajuste e se há fundo de reserva ou seguro. Se a parcela for reduzida, pergunte quanto vai pagar depois e como a diferença será cobrada.\n\nAgende sua avaliação com a AF em afcreditovaledoribeira.com.br\n\n#Consorcio #Imoveis #Cajati",
+      "approved": true,
+      "media": [
+        {
+          "path": "docs/media/consorcios-janeiro-2027/2027-01-02-15-01.jpg",
+          "sha256": "0cc1f1426599d200b6d0d33ae0cb4c866476867bd360df97a6d7c59b42149e47"
+        }
+      ]
+    },
+    {
+      "id": "jan2027_2027-01-02_18",
+      "at": "2027-01-02T18:14:00-03:00",
+      "kind": "STORY",
+      "title": "Você trocaria o apartamento por uma casa?",
+      "caption": "",
+      "approved": true,
+      "media": [
+        {
+          "path": "docs/media/consorcios-janeiro-2027/2027-01-02-18-01.jpg",
+          "sha256": "e63452dce96433066d2db1f122e76a2d72b0c3d888e17efa8454183084c6c78c"
+        }
+      ]
+    },
+    {
+      "id": "jan2027_2027-01-02_20",
+      "at": "2027-01-02T20:14:00-03:00",
+      "kind": "REEL",
+      "title": "Dar um lance garante a chave?",
+      "caption": "Se eu der um lance, já posso combinar a mudança?\n\nAntes de reservar o caminhão, veja se o seu prazo é flexível. A oferta de lance não garante a contemplação nem a data da compra. Antes de contar com as chaves, confira as regras do grupo e as condições para usar o crédito.\n\nAgende sua avaliação em afcreditovaledoribeira.com.br\n\n#ConsorcioImobiliario #Lance #ValeDoRibeira",
+      "approved": true,
+      "media": [
+        {
+          "path": "docs/media/consorcios-janeiro-2027/2027-01-02-20-01.mp4",
+          "sha256": "bcbe8f92292705956415505676e231f3f659d721ce93bea10924ff752b6da640"
+        }
+      ]
+    }
+  ],
+  "campaign": "consorcios"
+}

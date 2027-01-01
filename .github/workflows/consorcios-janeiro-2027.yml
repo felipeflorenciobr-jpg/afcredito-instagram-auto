@@ -13,10 +13,16 @@ on:
         type: choice
         options: [check, validate, publish]
         default: check
+      post_id:
+        description: 'ID do horário em recuperação, obrigatório só para publish manual'
+        type: string
+        required: false
   schedule:
     # Brasília, no horário previsto e com duas conferências na janela de 110 minutos.
-    - cron: '14,49 13,17,21 * 1 *'
-    - cron: '26 14,18,22 * 1 *'
+    - cron: '14,49 13,15,18,21,23 2-31 1 *'
+    - cron: '26 14,16,19,22 2-31 1 *'
+    - cron: '26 0 3-31 1 *'
+    - cron: '26 0 1 2 *'
 
 permissions:
   contents: write
@@ -29,7 +35,7 @@ jobs:
   janeiro:
     if: github.ref == 'refs/heads/main' && github.repository == 'felipeflorenciobr-jpg/afcredito-instagram-auto'
     runs-on: ubuntu-latest
-    timeout-minutes: 14
+    timeout-minutes: 18
     steps:
       - uses: actions/checkout@v4
         with:
@@ -49,6 +55,7 @@ jobs:
           PUBLISH_ENABLED: ${{ vars.PUBLISH_ENABLED }}
           GRAPH_API_VERSION: 'v26.0'
           MODE: ${{ inputs.mode }}
+          POST_ID: ${{ inputs.post_id }}
         run: |
           if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
             MODE=publish
