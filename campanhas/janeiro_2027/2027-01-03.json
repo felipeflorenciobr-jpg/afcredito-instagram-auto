@@ -1,0 +1,93 @@
+{
+  "account": "afcredito.valedoribeira",
+  "timezone": "America/Sao_Paulo",
+  "campaign": "consorcios",
+  "items": [
+    {
+      "id": "jan2027_2027-01-03_10",
+      "at": "2027-01-03T10:14:00-03:00",
+      "kind": "REEL",
+      "title": "A parcela vence antes de o aluguel cair na conta?",
+      "caption": "A parcela do consórcio vence no dia 8 e o aluguel só entra no dia 15. Como você cobre esses sete dias?\n\nNesse exemplo fictício, o inquilino paga em dia e ainda assim o dinheiro chega depois do vencimento. Marque as duas datas no calendário e veja quanto precisa deixar separado.\n\nAgende sua avaliação em afcreditovaledoribeira.com.br\n\n#ConsorcioImobiliario #ValeDoRibeira #Aluguel",
+      "approved": true,
+      "media": [
+        {
+          "path": "docs/media/consorcios-janeiro-2027/2027-01-03-10-01.mp4",
+          "sha256": "980f7ac4b3fd58a8e52be5ad9a5f86a37b6b24ba8d75b6b66c94175d7406d0ce"
+        }
+      ]
+    },
+    {
+      "id": "jan2027_2027-01-03_12",
+      "at": "2027-01-03T12:14:00-03:00",
+      "kind": "CAROUSEL",
+      "title": "Quem paga se o imóvel ficar vazio?",
+      "caption": "O último inquilino entregou as chaves. Até o próximo chegar, as parcelas que faltam no consórcio continuam por sua conta.\n\nExemplo fictício de um mês sem aluguel\nParcela de R$ 1.100 + condomínio de R$ 300 + IPTU de R$ 100 = R$ 1.500.\n\nEm dois meses, são R$ 3.000, fora reparos. Troque os valores pelos seus e compare o total com a reserva disponível.\n\nAgende sua avaliação em afcreditovaledoribeira.com.br\n\n#ConsorcioImobiliario #ValeDoRibeira #ImovelParaAlugar",
+      "approved": true,
+      "media": [
+        {
+          "path": "docs/media/consorcios-janeiro-2027/2027-01-03-12-01.jpg",
+          "sha256": "794b4205d2b9bd03a58c3e0c745df46b9484ccf1865bbdcb0f62bdc37d75f54e"
+        },
+        {
+          "path": "docs/media/consorcios-janeiro-2027/2027-01-03-12-02.jpg",
+          "sha256": "77e9b3650653ac66717f1ede23ce7417fd5cf28706568c9bc5d8c2b6d8812656"
+        },
+        {
+          "path": "docs/media/consorcios-janeiro-2027/2027-01-03-12-03.jpg",
+          "sha256": "c88fb443224fd2c79166d16662d45605cec92110b2e6c56402d2538cf1fe58f5"
+        },
+        {
+          "path": "docs/media/consorcios-janeiro-2027/2027-01-03-12-04.jpg",
+          "sha256": "4977fb365814b151b653ba808450319f84c769b4b6f119971d05d69f0d0ca7ba"
+        },
+        {
+          "path": "docs/media/consorcios-janeiro-2027/2027-01-03-12-05.jpg",
+          "sha256": "2b2712beae7be92b462f8f649e786eb61b1b616a4c78b7572d2b983a1dcb910c"
+        }
+      ]
+    },
+    {
+      "id": "jan2027_2027-01-03_15",
+      "at": "2027-01-03T15:14:00-03:00",
+      "kind": "FEED",
+      "title": "Alugar com ou sem móveis?",
+      "caption": "Já colocou o preço do sofá na conta?\n\nSe você pensa em comprar um imóvel por consórcio para alugar, compare anúncios do mesmo bairro, com metragem parecida. Veja a diferença de aluguel com e sem mobília.\n\nQuanto tempo levaria para essa diferença cobrir os móveis? Inclua reposições e meses sem inquilino. O valor anunciado pode ser diferente do que você vai receber.\n\nAgende sua avaliação em afcreditovaledoribeira.com.br\n\n#ConsorcioImobiliario #ValeDoRibeira #ImovelMobiliado",
+      "approved": true,
+      "media": [
+        {
+          "path": "docs/media/consorcios-janeiro-2027/2027-01-03-15-01.jpg",
+          "sha256": "2d472ba61790dbe2cbaa38cf514d62095ce27d654b0c2b2035e14a786312b100"
+        }
+      ]
+    },
+    {
+      "id": "jan2027_2027-01-03_18",
+      "at": "2027-01-03T18:14:00-03:00",
+      "kind": "STORY",
+      "title": "Se a casa precisar de pintura antes de alugar, sua reserva cobre?",
+      "caption": "",
+      "approved": true,
+      "media": [
+        {
+          "path": "docs/media/consorcios-janeiro-2027/2027-01-03-18-01.jpg",
+          "sha256": "ab1491d9bc51c06c46557950045864ae680285b756e1bff7dfe5766264aa94e0"
+        }
+      ]
+    },
+    {
+      "id": "jan2027_2027-01-03_20",
+      "at": "2027-01-03T20:14:00-03:00",
+      "kind": "REEL",
+      "title": "E se só a parcela subir?",
+      "caption": "Imagine que o aluguel recebido continue igual e a parcela do consórcio aumente. De onde sairia a diferença?\n\nConfira no contrato como o crédito é atualizado e como isso pode mudar a prestação. Depois, refaça o orçamento sem contar com um aumento do aluguel. Se ficar apertado, vale rever o valor da carta.\n\nAgende sua avaliação em afcreditovaledoribeira.com.br\n\n#ConsorcioImobiliario #ValeDoRibeira #Planejamento",
+      "approved": true,
+      "media": [
+        {
+          "path": "docs/media/consorcios-janeiro-2027/2027-01-03-20-01.mp4",
+          "sha256": "3de7e8378d179d585a689fe729a7a47767bfbac107d3d862745c52680fa9859b"
+        }
+      ]
+    }
+  ]
+}
